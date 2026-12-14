@@ -55,7 +55,7 @@ De acuerdo con lo expresado por el productor en la segunda entrevista, el sistem
 - Sustituir por completo la supervisión y las decisiones del encargado
 - Realizar cambios de flujo sin que el productor los autorice
 
-A.5 Descripción del proceso TO-BE
+### A.5 Descripción del proceso TO-BE
 1.	El encargado verifica que exista disponibilidad de agua y permite su entrada al área de riego.
 2.	El agua comienza a avanzar hacia la zona que recibirá el riego.
 3.	El sensor obtiene una lectura del nivel del agua y la envía al sistema.
