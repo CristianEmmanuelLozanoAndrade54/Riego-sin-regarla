@@ -37,9 +37,9 @@
 
 | Trabajo | Enlace al original o carpeta |
 |---|---|
-| U2: procesos AS-IS y TO-BE | Integrados en [U2-E01](docs/U2/U2-E01_RiegoSinRegarla_ModeloNegocio.pdf) |
-| U3: prototipo o wireframes | [Prototipo en Figma](https://www.figma.com/make/WiKXpLWr7vupJOECNt3MyL/Interfaz-de-Riego-Natural?t=DipdOTpHiuYdy7GB-20&fullscreen=1) 
-| U4: casos de uso, dominio, clases y secuencia del proyecto e individuales | [Abrir editables UML](docs/U4/modelos/) |
+| U2: procesos AS-IS y TO-BE | Integrados en [U2-E01](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/blob/main/docs/U2/U2-E01_Umisumi_ModeloNegocio.pdf) |
+| U3: prototipo o wireframes | [Prototipo en Figma](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/tree/main/docs/U3/prototipo) 
+| U4: casos de uso, dominio, clases y secuencia del proyecto e individuales | [Abrir editables UML](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/tree/main/docs/U4/modelos) |
 | U5: flujo de revisión por Pull Requests | [Abrir editable](docs/U5/figuras/U5_Flujo_Revision_PR.drawio) |
 
 **Pruebas:** diseñadas, no ejecutadas; consultar el apartado B del informe U5.
@@ -47,9 +47,10 @@
 ## 5. Seguimiento y colaboración
 
 - **Trello:** [Tablero del proyecto Riego sin Regarla](https://trello.com/b/9fPSPRCr/riego-sin-regarla1).
-- **Actividad principal de U5:** Integración final del informe A–I (`ACT-106`), dictamen de observaciones cruzadas (`ACT-103`), homologación de archivos, actualización de `README.md` y verificación en `main`.
-- **Cuentas de GitHub del equipo:** Ana Cristina Bermejo (`Cristina-Bermejo`), Génesis Marisol López (`Marilopez22`) y Cristian Emmanuel Lozano (`CristianEmmanuelLozanoAndrade54`).
-- **Ramas de trabajo U5:** `u5-ana-bermejo`, `u5-genesis-lopez`, `u5-cristian-lozano` e integración en `u5-integracion`.
+- **Actividad principal de U5:** Integración final del informe A–I [ACT-106 Integrar el informe grupal U5-E01](https://trello.com/c/0eyGHfhx/58-act-106-integrar-el-informe-grupal-u5-e01), dictamen de observaciones cruzadas [ACT-103 Registrar las observaciones cruzadas recibidas](https://trello.com/c/Zx2jm7s4/55-act-103-registrar-las-observaciones-cruzadas-recibidas), homologación de archivos, actualización de `README.md` y verificación en `main`.
+- **PR individuales U5:**
+- **Rama de integración U5:**[RI U5](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/tree/U5-Rama-de-Integracion)
+- **PR general hacia main:**
 
 ## 6. Revisión cruzada y continuidad
 
