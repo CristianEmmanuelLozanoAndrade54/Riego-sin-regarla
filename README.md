@@ -40,7 +40,7 @@
 | U2: procesos AS-IS y TO-BE | Integrados en [U2-E01](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/blob/main/docs/U2/U2-E01_Umisumi_ModeloNegocio.pdf) |
 | U3: prototipo o wireframes | [Prototipo en Figma](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/tree/main/docs/U3/prototipo) 
 | U4: casos de uso, dominio, clases y secuencia del proyecto e individuales | [Abrir editables UML](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/tree/main/docs/U4/modelos) |
-| U5: flujo de revisión por Pull Requests | [Abrir editable](docs/U5/figuras/U5_Flujo_Revision_PR.drawio) |
+| U5: flujo de revisión por Pull Requests | [Abrir editable](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/blob/main/docs/U5/Figuras/U5_Flujo_Revision_PR.drawio) |
 
 **Pruebas:** diseñadas, no ejecutadas; consultar el apartado B del informe U5.
 
@@ -48,9 +48,9 @@
 
 - **Trello:** [Tablero del proyecto Riego sin Regarla](https://trello.com/b/9fPSPRCr/riego-sin-regarla1).
 - **Actividad principal de U5:** Integración final del informe A–I [ACT-106 Integrar el informe grupal U5-E01](https://trello.com/c/0eyGHfhx/58-act-106-integrar-el-informe-grupal-u5-e01), dictamen de observaciones cruzadas [ACT-103 Registrar las observaciones cruzadas recibidas](https://trello.com/c/Zx2jm7s4/55-act-103-registrar-las-observaciones-cruzadas-recibidas), homologación de archivos, actualización de `README.md` y verificación en `main`.
-- **PR individuales U5:**
+- **PR individuales U5:**[Ana Cristina Bermejo](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/pulls?q=is%3Apr+state%3Aclosed+author%3ACristina-Bermejo) [Marisol Lopez](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/pulls?q=is%3Apr+state%3Aclosed+author%3AMarilopez22) [Cristian Lozano] (https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/pulls?q=is%3Apr+state%3Aclosed+author%3ACristianEmmanuelLozanoAndrade54)
 - **Rama de integración U5:**[RI U5](https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/tree/U5-Rama-de-Integracion)
-- **PR general hacia main:**
+- **PR general hacia main:**(https://github.com/CristianEmmanuelLozanoAndrade54/Riego-sin-regarla/pull/20)
 
 ## 6. Revisión cruzada y continuidad
 
