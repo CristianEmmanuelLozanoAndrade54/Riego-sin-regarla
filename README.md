@@ -1,30 +1,60 @@
-# Riego sin Regarla
+# Riego sin Regarla — Supervisión del Riego por Inundación en una Nogalera
 
-Repositorio para el proyecto **RE: RiegosinRegarla** — Equipo: **EQ-0**  
-Materia: Fundamentos de Ingeniería de Software 
-Docente: Ruth Aivi Chávez Rodríguez
+**Asignatura:** Fundamentos de Ingeniería de Software (SCC-1007)  
+**Equipo:** Equipo 1 — Los Umisumi (EQ01)  
+**Docente:** Ruth Aivi Chávez Rodríguez  
+**Estado:** Propuesta de software documentada (análisis y diseño); aplicación no implementada y sin sensores instalados.  
+**Última actualización:** 13 de diciembre de 2026.
 
-## Integrantes
+## 1. Contexto del proyecto
 
-* **Ana Cristina Bermejo Rodriguez** — ** (U4)** *(U1: Análisis | U2: Desarrollo | U3: Documentación)* — Requisitos: `RF-05`, `RF-06` — Rama: ``
-* **Genesis Marisol Lopez Medina** — ** (U4)** *(U1: Desarrollo | U2: Calidad y documentación | U3: Coordinación)* — Requisitos: `RF-01`, `RF-02` — Rama: ``
-* **Cristian Emmanuel Lozano Andrade** — ** (U4)** *(U1: Calidad y documentación | U2: Coordinación | U3: Análisis y QA)* — Requisitos: `RF-04`, `RNF-02` — Rama: ``
+- **Problema:** En una pequeña nogalera el riego por inundación y el control de compuertas entre melgas se realizan de forma completamente manual y mediante observación visual del agua. Esto exige vigilancia constante del productor o encargado, puede provocar distribución poco uniforme o desperdicio de agua y no deja un historial confiable de las zonas regadas ni de los cambios de flujo realizados.
+- **Objetivo:** Proponer un sistema de apoyo al control del riego por inundación que valide las lecturas recibidas del sensor, evalúe las condiciones de riego considerando nivel de agua, tiempo y terreno, notifique al productor para que conserve la autorización explícita de cada cambio de flujo y conserve un historial de zonas regadas y movimientos entre melgas.
+- **Alcance:** Incluye validación de lecturas del sensor (`RF-GENESIS-01`), evaluación de condiciones de riego por zona (`RF-CRISTIAN-01`), notificación y autorización obligatoria del productor para cambios de flujo (`RF-CRISTIAN-02`), registro de cambios de flujo (`RF-ANA-01`), registro de zonas regadas (`RF-GENESIS-02`) y conservación de registros tras reiniciar la aplicación (`RNF-ANA-02`). Quedan fuera administrar el agua del distrito de riego, elaborar calendarios agrícolas completos, sustituir la decisión del productor y ejecutar cambios automáticos sin autorización.
+- **Logros del proyecto (puntos fuertes):** Se construyó trazabilidad completa de U1 a U5 sobre seis requisitos verificables (cinco funcionales y uno no funcional), un boceto exploratorio en Figma complementado en `docs/U3/prototipo/`, siete diagramas UML editables en `docs/U4/modelos/`, y dos cadenas completas de calidad bajo ISO/IEC 25010:2023 con pruebas diseñadas y metas propuestas en el informe final (`docs/U5/U5-E01_RiegoSinRegarla_CalidadYCierre.pdf`).
 
-## Organización
+## 2. Integrantes y roles por unidad
 
-* `docs/U1/`: expediente inicial del equipo (`U1-E01`) y análisis individuales (`U1-E02`)
-* `docs/U2/`: modelo de negocio `AS-IS` / `TO-BE` (`U2-E01`) y análisis individuales (`U2-E02`)
-* `docs/U3/`: especificación de requisitos del equipo (`U3-E01_RiegosinRegarla_Requisitos.md`) e informes individuales (`U3-E02`)
-* `docs/U3/aportes/`: borradores individuales de investigación por autor
-* `docs/U3/prototipo/`: boceto del recorrido prioritario `TO-BE` (`01 Inicio` a `04 Resultado`)
-* `docs/U4/`: modelo de análisis integrado del equipo (`U4-E01_RiegosinRegarla_ModeloAnalisis.pdf`) e informes individuales de escenario (`U4-E02`)
-* `docs/U4/aportes/`: borradores en Markdown de cada apartado para ensamblar `U4-E01`
-* `docs/U4/modelos/`: diagramas UML editables del equipo en `diagrams.net` (`U4-E01_CasosUso.drawio`, `U4-E01_Dominio.drawio`, `U4-E01_Clases.drawio` y `U4-E01_Secuencia.drawio`)
-* `docs/U4/modelos/individuales/`: diagramas de secuencia editables individuales (`U4-E02_NombreIntegrante_Secuencia.drawio`)
-* `gestion/acuerdos/`: acuerdos de trabajo del equipo
-* `gestion/bitacoras/`: bitácoras individuales por unidad (`U1/`, `U2/`, `U3/` y `U4/`)
+| Nombre y apellido | U1 | U2 | U3 | U4 | U5 |
+|---|---|---|---|---|---|
+| BERMEJO RODRÍGUEZ Ana Cristina | Análisis | Coordinación y Desarrollo | Análisis | Calidad y Documentación | Coordinación y Desarrollo |
+| LÓPEZ MEDINA Génesis Marisol | Desarrollo | Análisis | Desarrollo y Coordinación | Análisis | Calidad y Documentación |
+| LOZANO ANDRADE Cristian Emmanuel | Proyecto Flux* | Calidad y Documentación | Calidad y Documentación | Desarrollo y Coordinación | Análisis |
 
-## Seguimiento 
+**Cambios de integrantes o proyecto:** Al concluir la Unidad 1 salieron del equipo Erick Martínez Rocha y Yahir Alejandro Vázquez Maciel, e ingresó Cristian Emmanuel Lozano Andrade al inicio de la Unidad 2 (documentado en `docs/U2/U2-E01_RiegoSinRegarla_ModeloNegocio.pdf`). El proyecto se mantuvo sin cambios durante todo el semestre.
 
-**Trello:** [Riego sin regarla](https://trello.com/b/9fPSPRCr/riego-sin-regarla1)
-- **Classroom:** entrega oficial de las evidencias solicitadas
+## 3. Evidencias finales en `main`
+
+| Unidad | Qué se trabajó y qué se logró | Enlace real |
+|---|---|---|
+| U1 | Problema en la nogalera, propuesta inicial, acta de organización, investigación técnica y análisis individuales de casos. | [Evidencias U1](docs/U1/) |
+| U2 | Delimitación del proceso, modelado AS-IS y TO-BE, propuesta de valor, supuestos, riesgos y análisis individuales. | [Evidencias U2](docs/U2/) |
+| U3 | Especificación de seis requisitos verificables (5 RF y 1 RNF), criterios de aceptación, backlog, trazabilidad y boceto exploratorio. | [Evidencias U3](docs/U3/) |
+| U4 | Modelo de análisis integrado UML (casos de uso, dominio, clases, objeto y secuencia) y tres escenarios individuales. | [Informe U4](docs/U4/U4-E01_RiegoSinRegarla_ModeloAnalisis.pdf) |
+| U5 | Plan de calidad (ISO/IEC 25010), seguridad (NIST SP 800-218), mantenimiento, aseguramiento, revisión cruzada, continuidad, análisis individuales (G) y bitácoras (H). | [Informe U5](docs/U5/U5-E01_RiegoSinRegarla_CalidadYCierre.pdf) |
+
+## 4. Originales y editables
+
+| Trabajo | Enlace al original o carpeta |
+|---|---|
+| U2: procesos AS-IS y TO-BE | Integrados en [U2-E01](docs/U2/U2-E01_RiegoSinRegarla_ModeloNegocio.pdf) |
+| U3: prototipo o wireframes | [Prototipo en Figma](https://www.figma.com/make/WiKXpLWr7vupJOECNt3MyL/Interfaz-de-Riego-Natural?t=DipdOTpHiuYdy7GB-20&fullscreen=1) 
+| U4: casos de uso, dominio, clases y secuencia del proyecto e individuales | [Abrir editables UML](docs/U4/modelos/) |
+| U5: flujo de revisión por Pull Requests | [Abrir editable](docs/U5/figuras/U5_Flujo_Revision_PR.drawio) |
+
+**Pruebas:** diseñadas, no ejecutadas; consultar el apartado B del informe U5.
+
+## 5. Seguimiento y colaboración
+
+- **Trello:** [Tablero del proyecto Riego sin Regarla](https://trello.com/b/9fPSPRCr/riego-sin-regarla1).
+- **Actividad principal de U5:** Integración final del informe A–I (`ACT-106`), dictamen de observaciones cruzadas (`ACT-103`), homologación de archivos, actualización de `README.md` y verificación en `main`.
+- **Cuentas de GitHub del equipo:** Ana Cristina Bermejo (`Cristina-Bermejo`), Génesis Marisol López (`Marilopez22`) y Cristian Emmanuel Lozano (`CristianEmmanuelLozanoAndrade54`).
+- **Ramas de trabajo U5:** `u5-ana-bermejo`, `u5-genesis-lopez`, `u5-cristian-lozano` e integración en `u5-integracion`.
+
+## 6. Revisión cruzada y continuidad
+
+- **Proyecto que nos revisó:** Fichados (revisión recibida sobre `U4-E01`).
+- **Observaciones y decisiones:** consultar el Apartado E (Tabla 4) del [informe U5](docs/U5/U5-E01_RiegoSinRegarla_CalidadYCierre.pdf).
+- **Pendientes de continuidad:** consultar el Apartado F (Tabla 5) del mismo informe.
+- **Siguiente paso prioritario:** Validar en una nueva entrevista de campo con el productor César Ramírez Grimaldo los valores concretos de nivel de agua y tiempo de riego por zona, los criterios técnicos de lectura no confiable y el respaldo manual ante fallos del sensor (`RF-GENESIS-01`, `RF-CRISTIAN-01` y `RF-CRISTIAN-02`), además de completar la depuración de `RegistroRiego` y del bloque `alt` de rechazo en los modelos UML antes de iniciar cualquier implementación.
+
