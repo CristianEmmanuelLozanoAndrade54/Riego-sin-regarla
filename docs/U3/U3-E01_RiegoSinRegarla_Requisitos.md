@@ -55,12 +55,18 @@ De acuerdo con lo expresado por el productor en la segunda entrevista, el sistem
 - Sustituir por completo la supervisión y las decisiones del encargado
 - Realizar cambios de flujo sin que el productor los autorice
 
-### A.5 Indicador de mejora
-
-La mejora se evaluará mediante la diferencia entre el tiempo de espera estimado que muestra XALTIL y el tiempo real que espera el paciente en el centro de salud.
-
-**Estado del alcance:** Definido inicialmente con base en el documento U2-E01. Pendiente de validación con los stakeholders.
-
+A.5 Descripción del proceso TO-BE
+1.	El encargado verifica que exista disponibilidad de agua y permite su entrada al área de riego.
+2.	El agua comienza a avanzar hacia la zona que recibirá el riego.
+3.	El sensor obtiene una lectura del nivel del agua y la envía al sistema.
+4.	El sistema revisa si la lectura recibida puede utilizarse para la evaluación.
+5.	Si no se puede confirmar que la lectura sea correcta, el sistema no deberá utilizarla para determinar un cambio de flujo. Se contempla el procedimiento de recuperación correspondiente y se notifica al encargado cuando sea necesaria su intervención.
+6.	Si la lectura es válida, el sistema considera el nivel del agua, el tiempo de riego y las condiciones correspondientes a la zona.
+7.	Si todavía no se cumplen las condiciones necesarias, continúa la supervisión.
+8.	Cuando se identifican las condiciones para considerar que la zona recibió suficiente agua, el sistema notifica al productor.
+9.	El productor revisa la información y decide si autoriza el cambio de flujo.
+10.	Si el productor autoriza el cambio, se realiza la operación correspondiente para dirigir el agua hacia otra zona.
+11.	El proceso se repite en las zonas que correspondan al turno de riego.
 ---
 
 ## B. Fuentes y necesidades
